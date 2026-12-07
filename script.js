@@ -2,6 +2,14 @@
 // ESdras & Thay — JavaScript do site
 // ============================================
 
+// 0. Ao voltar da página "Nossa História", começa sempre do topo
+if (location.hash === "#inicio") {
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  history.replaceState(null, "", location.pathname);
+  window.scrollTo(0, 0);
+  window.addEventListener("load", () => window.scrollTo(0, 0));
+}
+
 // 1. Fotos aparecem enquanto a pessoa rola a página
 const reveals = document.querySelectorAll(".reveal");
 

@@ -10,15 +10,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=15">
+  <!-- Aplica o tema salvo antes de a página aparecer (evita piscar) -->
+  <script>if (localStorage.getItem("tema") === "escuro") document.documentElement.dataset.theme = "dark";</script>
 </head>
 
 <body>
 
   <div class="hearts" aria-hidden="true"></div>
 
-  <header class="hero">
+  <header class="hero" id="inicio">
     <nav class="nav">
+      <a class="story-btn" href="historia.html">Nossa História</a>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Ativar modo escuro" title="Modo escuro">🌙</button>
       <div class="logo">E <span>♥</span> T</div>
       <a href="#momentos">Momentos</a>
       <a href="#cantinho">Nosso cantinho</a>
@@ -189,7 +193,8 @@ Eu te amo mais do que consigo colocar em palavras, meu amor. E espero poder cont
     <span>∞</span>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
+  <script src="tema.js"></script>
 </body>
 
 </html>
